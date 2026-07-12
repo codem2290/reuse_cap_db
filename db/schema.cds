@@ -15,3 +15,8 @@ entity Employees {
         phone       : String(20);
         managerId   : Integer;
 }
+
+entity status {
+    key statusId : Integer;
+        statusName  : String(50);
+}
