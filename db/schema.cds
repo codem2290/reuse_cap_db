@@ -1,5 +1,6 @@
 namespace reuse.db;
 
+//Entity for Storing Manager Details
 entity Managers {
     key managerId : Integer;
         name      : String(100);
