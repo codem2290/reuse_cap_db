@@ -1,0 +1,13 @@
+{
+    "role": {
+        "name": "EXTERNAL_MANAGER_ACCESS",
+        "object_privileges": [
+            {
+                "name": "REUSE_DB_MANAGERS",
+                "type": "TABLE",
+                "privileges": ["SELECT"],
+                "privileges_with_grant_option": []
+            }
+        ]
+    }
+}
